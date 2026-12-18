@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Olivier Cots' GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Commits  (last year) : 10763, Total PRs: 2243, Total Issues: 1316, Contributed to (last year): 75</desc>
+        <desc id="descId">Total Commits  (last year) : 10783, Total PRs: 2249, Total Issues: 1317, Contributed to (last year): 75</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 57.346532786214944;
+        stroke-dashoffset: 57.34653278621452;
       }
     }
   
